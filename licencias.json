@@ -4,7 +4,7 @@
   "default": true,
   "maquinas": {
     "bd3454a0655694e148a779fda5a759f6": {
-      "activa": true
+      "activa": false
     }
   }
 }
