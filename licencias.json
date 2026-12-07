@@ -1,10 +1,10 @@
 {
-  "emitido": "2026-12-07",
-  "pulse": true,
-  "default": true,
-  "maquinas": {
-    "bd3454a0655694e148a779fda5a759f6": {
-      "activa": false
-    }
-  }
+    "emitido":  "2026-12-07",
+    "pulse":  true,
+    "default":  true,
+    "maquinas":  {
+                     "bd3454a0655694e148a779fda5a759f6":  {
+                                                              "activa":  true
+                                                          }
+                 }
 }
