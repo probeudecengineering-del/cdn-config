@@ -1,0 +1,3 @@
+# Estos archivos se firman byte-a-byte: git NO debe tocar sus finales de linea.
+licencias.json -text
+licencias.sig -text
