@@ -3,10 +3,13 @@
     "pulse":  true,
     "default":  true,
     "maquinas":  {
+                     "29ce3b833b9c7375fd7a797a0ffa07bb":  {
+                                                              "activa":  true
+                                                          },
                      "550d63902628b377b9cc0807d76e68ee":  {
                                                               "activa":  true
                                                           },
-                     "29ce3b833b9c7375fd7a797a0ffa07bb":  {
+                     "95b86a4815062205f0a47fceb387fb4c":  {
                                                               "activa":  true
                                                           }
                  }
