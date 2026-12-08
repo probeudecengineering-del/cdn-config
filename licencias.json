@@ -3,6 +3,15 @@
     "pulse":  true,
     "default":  true,
     "maquinas":  {
+                     "95b86a4815062205f0a47fceb387fb4c":  {
+                                                              "activa":  true
+                                                          },
+                     "084dff6c679146f0cd70ecd12df801f7":  {
+                                                              "activa":  true
+                                                          },
+                     "550d63902628b377b9cc0807d76e68ee":  {
+                                                              "activa":  true
+                                                          },
                      "894ddd38875cfd0187121925b7d2ef94":  {
                                                               "activa":  true
                                                           },
@@ -10,12 +19,6 @@
                                                               "activa":  true
                                                           },
                      "459326a630e0d9adc28918a02553e050":  {
-                                                              "activa":  true
-                                                          },
-                     "550d63902628b377b9cc0807d76e68ee":  {
-                                                              "activa":  true
-                                                          },
-                     "95b86a4815062205f0a47fceb387fb4c":  {
                                                               "activa":  true
                                                           }
                  }
