@@ -1,9 +1,12 @@
 {
-    "emitido":  "2026-12-08",
+    "emitido":  "2026-12-15",
     "pulse":  true,
     "default":  true,
     "maquinas":  {
                      "95b86a4815062205f0a47fceb387fb4c":  {
+                                                              "activa":  true
+                                                          },
+                     "32b0b3e7e5dac136ecd114f5894655dc":  {
                                                               "activa":  true
                                                           },
                      "084dff6c679146f0cd70ecd12df801f7":  {
